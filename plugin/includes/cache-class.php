@@ -109,7 +109,7 @@ class Cache {
 	 */
 	private function get_post_type_taxonomies( $post_type ) {
 
-		return get_object_taxonomies( $post->post_type );
+		return get_object_taxonomies( $post_type );
 
 	}
 
